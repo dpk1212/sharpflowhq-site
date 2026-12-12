@@ -1,0 +1,353 @@
+{
+  "brand": "Sharp Flow",
+  "formerly": "NHL Savant",
+  "website": "https://sharpflowhq.com/",
+  "x": "https://x.com/Real_NHL_Savant",
+  "what_it_is": "Sharp Flow follows the money of bettors with long winning records. Members see every play on the live board before it locks, 15 minutes before the start. These pages show one free read per sport each day, how many proven bettors are on every other game, and every play with its price and units once the game begins. Every play is graded after the final, losses included. Not a sportsbook.",
+  "updated": "2026-12-12T18:37:55.000Z",
+  "date": "2026-12-12",
+  "record": {
+    "since": "2026-06-01",
+    "all": {
+      "record": "1335-1008-23",
+      "units": 297.65,
+      "roi_percent": 5
+    },
+    "last_30_days": {
+      "record": "389-257-8",
+      "units": 93.54,
+      "roi_percent": 6.8
+    },
+    "last_7_days": {
+      "record": "95-62",
+      "units": 38.21,
+      "roi_percent": 11.8
+    },
+    "page": "https://sharpflowhq.com/record/"
+  },
+  "sports": [
+    {
+      "sport": "NBA",
+      "page": "https://sharpflowhq.com/nba/",
+      "free_reads": [
+        {
+          "game": "Bucks @ Grizzlies",
+          "lean": "Over 226",
+          "proven_for": 2,
+          "proven_against": 0,
+          "status": "lean",
+          "locks_at": "2026-12-12T21:55:00.000Z"
+        }
+      ],
+      "other_games_on_board": [
+        {
+          "game": "Magic @ 76ers",
+          "proven_for": 2,
+          "proven_against": 1,
+          "locks_at": "2026-12-13T00:25:00.000Z"
+        },
+        {
+          "game": "Warriors @ Cavaliers",
+          "proven_for": 1,
+          "proven_against": 1,
+          "locks_at": "2026-12-13T00:55:00.000Z"
+        },
+        {
+          "game": "Timberwolves @ Suns",
+          "proven_for": 2,
+          "proven_against": 0,
+          "locks_at": "2026-12-13T01:55:00.000Z"
+        }
+      ],
+      "started_today": [],
+      "record_last_30_days": {
+        "record": "68-36",
+        "units": 35.75,
+        "roi_percent": 14.4
+      }
+    },
+    {
+      "sport": "NHL",
+      "page": "https://sharpflowhq.com/nhl/",
+      "free_reads": [
+        {
+          "game": "Jets @ Wild",
+          "lean": "Wild moneyline",
+          "proven_for": 1,
+          "proven_against": 0,
+          "status": "lean",
+          "locks_at": "2026-12-12T20:25:00.000Z"
+        }
+      ],
+      "other_games_on_board": [
+        {
+          "game": "Panthers @ Red Wings",
+          "proven_for": 1,
+          "proven_against": 0,
+          "locks_at": "2026-12-12T23:55:00.000Z"
+        },
+        {
+          "game": "Golden Knights @ Maple Leafs",
+          "proven_for": 1,
+          "proven_against": 0,
+          "locks_at": "2026-12-12T23:55:00.000Z"
+        },
+        {
+          "game": "Blues @ Stars",
+          "proven_for": 1,
+          "proven_against": 1,
+          "locks_at": "2026-12-13T00:55:00.000Z"
+        },
+        {
+          "game": "Predators @ Kraken",
+          "proven_for": 1,
+          "proven_against": 0,
+          "locks_at": "2026-12-13T02:55:00.000Z"
+        }
+      ],
+      "started_today": [],
+      "record_last_30_days": {
+        "record": "53-44",
+        "units": 0.91,
+        "roi_percent": 0.4
+      }
+    },
+    {
+      "sport": "NFL",
+      "page": "https://sharpflowhq.com/nfl/",
+      "free_reads": [],
+      "other_games_on_board": [],
+      "started_today": [],
+      "record_last_30_days": {
+        "record": "17-14-1",
+        "units": 1.33,
+        "roi_percent": 1.7
+      }
+    },
+    {
+      "sport": "College basketball",
+      "page": "https://sharpflowhq.com/college-basketball/",
+      "free_reads": [],
+      "other_games_on_board": [
+        {
+          "game": "Butler Bulldogs @ Providence Friars",
+          "proven_for": 1,
+          "proven_against": 0,
+          "locks_at": "2026-12-12T18:45:00.000Z"
+        },
+        {
+          "game": "St. Bonaventure Bonnies @ Temple Owls",
+          "proven_for": 1,
+          "proven_against": 0,
+          "locks_at": "2026-12-12T18:45:00.000Z"
+        },
+        {
+          "game": "West Georgia Wolves @ Vanderbilt Commodores",
+          "proven_for": null,
+          "proven_against": null,
+          "locks_at": "2026-12-12T18:45:00.000Z"
+        },
+        {
+          "game": "Tennessee Tech Golden Eagles @ Arizona Wildcats",
+          "proven_for": null,
+          "proven_against": null,
+          "locks_at": "2026-12-12T19:15:00.000Z"
+        },
+        {
+          "game": "UIC Flames @ Milwaukee Panthers",
+          "proven_for": null,
+          "proven_against": null,
+          "locks_at": "2026-12-12T19:45:00.000Z"
+        },
+        {
+          "game": "Louisville Cardinals @ Kentucky Wildcats",
+          "proven_for": null,
+          "proven_against": null,
+          "locks_at": "2026-12-12T20:45:00.000Z"
+        },
+        {
+          "game": "Seton Hall Pirates @ Rutgers Scarlet Knights",
+          "proven_for": 1,
+          "proven_against": 0,
+          "locks_at": "2026-12-12T21:15:00.000Z"
+        },
+        {
+          "game": "Idaho Vandals @ South Dakota State Jackrabbits",
+          "proven_for": null,
+          "proven_against": null,
+          "locks_at": "2026-12-12T22:15:00.000Z"
+        },
+        {
+          "game": "Miami Hurricanes @ Texas Longhorns",
+          "proven_for": 1,
+          "proven_against": 0,
+          "locks_at": "2026-12-12T22:15:00.000Z"
+        },
+        {
+          "game": "DePaul Blue Demons @ Saint Louis Billikens",
+          "proven_for": 1,
+          "proven_against": 0,
+          "locks_at": "2026-12-12T23:15:00.000Z"
+        },
+        {
+          "game": "Canisius Golden Griffins @ Duquesne Dukes",
+          "proven_for": null,
+          "proven_against": null,
+          "locks_at": "2026-12-13T00:15:00.000Z"
+        }
+      ],
+      "started_today": [
+        {
+          "game": "George Washington Revolutionaries @ Boston College Eagles",
+          "play": "George Washington Revolutionaries moneyline at +164 (2.5 units)",
+          "result": "in play"
+        },
+        {
+          "game": "Old Dominion Monarchs @ George Mason Patriots",
+          "play": "Old Dominion Monarchs +11 at -108 (3 units)",
+          "result": "in play"
+        }
+      ],
+      "record_last_30_days": {
+        "record": "66-31-3",
+        "units": 47.43,
+        "roi_percent": 21.9
+      }
+    },
+    {
+      "sport": "College football",
+      "page": "https://sharpflowhq.com/college-football/",
+      "free_reads": [],
+      "other_games_on_board": [],
+      "started_today": [],
+      "record_last_30_days": {
+        "record": "50-40-1",
+        "units": 1.1,
+        "roi_percent": 0.6
+      }
+    },
+    {
+      "sport": "MLB",
+      "page": "https://sharpflowhq.com/mlb/",
+      "free_reads": [],
+      "other_games_on_board": [],
+      "started_today": [],
+      "record_last_30_days": null
+    },
+    {
+      "sport": "WNBA",
+      "page": "https://sharpflowhq.com/wnba/",
+      "free_reads": [],
+      "other_games_on_board": [],
+      "started_today": [],
+      "record_last_30_days": null
+    },
+    {
+      "sport": "Soccer",
+      "page": "https://sharpflowhq.com/soccer/",
+      "free_reads": [],
+      "other_games_on_board": [],
+      "started_today": [
+        {
+          "game": "Chelsea FC vs Manchester City FC",
+          "play": "Manchester City FC moneyline at -150 (2 units)",
+          "result": "in play"
+        }
+      ],
+      "record_last_30_days": {
+        "record": "25-22",
+        "units": -7.82,
+        "roi_percent": -8.9
+      }
+    },
+    {
+      "sport": "Tennis (ATP)",
+      "page": "https://sharpflowhq.com/tennis/",
+      "free_reads": [],
+      "other_games_on_board": [
+        {
+          "game": "Jan Kumstat vs Darwin Blanch",
+          "proven_for": 1,
+          "proven_against": 0,
+          "locks_at": "2026-12-12T19:15:00.000Z"
+        }
+      ],
+      "started_today": [],
+      "record_last_30_days": {
+        "record": "48-26-2",
+        "units": 20.68,
+        "roi_percent": 16.2
+      }
+    },
+    {
+      "sport": "UFC",
+      "page": "https://sharpflowhq.com/ufc/",
+      "free_reads": [],
+      "other_games_on_board": [
+        {
+          "game": "Sergei Pavlovich vs Alex Pereira",
+          "proven_for": 4,
+          "proven_against": 0,
+          "locks_at": "2026-12-12T21:45:00.000Z"
+        },
+        {
+          "game": "Charles Johnson vs Brandon Moreno",
+          "proven_for": 1,
+          "proven_against": 0,
+          "locks_at": "2026-12-13T03:00:00.000Z"
+        }
+      ],
+      "started_today": [],
+      "record_last_30_days": {
+        "record": "9-4",
+        "units": 5.28,
+        "roi_percent": 26.4
+      }
+    },
+    {
+      "sport": "Counter-Strike 2",
+      "page": "https://sharpflowhq.com/cs2/",
+      "free_reads": [],
+      "other_games_on_board": [],
+      "started_today": [
+        {
+          "game": "G2 vs Natus Vincere",
+          "play": "Natus Vincere moneyline at -178 (4 units)",
+          "result": "WIN"
+        },
+        {
+          "game": "G2 Ares vs Prestige",
+          "play": "G2 Ares moneyline at -165 (1 unit)",
+          "result": "WIN"
+        },
+        {
+          "game": "Betclic Apogee Esports vs ex-RUSTEC",
+          "play": "ex-RUSTEC moneyline at +112 (2.5 units)",
+          "result": "WIN"
+        },
+        {
+          "game": "Metizport vs Infinite",
+          "play": "Infinite moneyline at +156 (1.5 units)",
+          "result": "in play"
+        }
+      ],
+      "record_last_30_days": {
+        "record": "53-39-1",
+        "units": -10.12,
+        "roi_percent": -5.7
+      }
+    },
+    {
+      "sport": "League of Legends",
+      "page": "https://sharpflowhq.com/league-of-legends/",
+      "free_reads": [],
+      "other_games_on_board": [],
+      "started_today": [],
+      "record_last_30_days": {
+        "record": "0-1",
+        "units": -1,
+        "roi_percent": -100
+      }
+    }
+  ]
+}

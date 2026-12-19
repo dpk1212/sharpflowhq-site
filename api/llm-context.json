@@ -1,0 +1,270 @@
+{
+  "brand": "Sharp Flow",
+  "formerly": "NHL Savant",
+  "website": "https://sharpflowhq.com/",
+  "x": "https://x.com/Real_NHL_Savant",
+  "what_it_is": "Sharp Flow follows the money of bettors with long winning records. Members see every play on the live board before it locks, 15 minutes before the start. These pages show one free read per sport each day, how many proven bettors are on every other game, and every play with its price and units once the game begins. Every play is graded after the final, losses included. Not a sportsbook.",
+  "updated": "2026-12-19T20:18:02.000Z",
+  "date": "2026-12-19",
+  "record": {
+    "since": "2026-06-01",
+    "all": {
+      "record": "1424-1073-26",
+      "units": 317.09,
+      "roi_percent": 5.1
+    },
+    "last_30_days": {
+      "record": "409-257-7",
+      "units": 145.15,
+      "roi_percent": 10.5
+    },
+    "last_7_days": {
+      "record": "89-62-3",
+      "units": 29.94,
+      "roi_percent": 9.9
+    },
+    "page": "https://sharpflowhq.com/record/"
+  },
+  "sports": [
+    {
+      "sport": "NBA",
+      "page": "https://sharpflowhq.com/nba/",
+      "free_reads": [],
+      "other_games_on_board": [
+        {
+          "game": "Trail Blazers @ Hornets",
+          "proven_for": 2,
+          "proven_against": 1,
+          "locks_at": "2026-12-19T22:55:00.000Z"
+        }
+      ],
+      "started_today": [],
+      "record_last_30_days": {
+        "record": "78-38",
+        "units": 62.6,
+        "roi_percent": 23.9
+      }
+    },
+    {
+      "sport": "NHL",
+      "page": "https://sharpflowhq.com/nhl/",
+      "free_reads": [],
+      "other_games_on_board": [
+        {
+          "game": "Los Angeles Kings @ Columbus Blue Jackets",
+          "proven_for": 1,
+          "proven_against": 0,
+          "locks_at": "2026-12-19T23:55:00.000Z"
+        },
+        {
+          "game": "Tampa Bay Lightning @ Toronto Maple Leafs",
+          "proven_for": 3,
+          "proven_against": 0,
+          "locks_at": "2026-12-19T23:55:00.000Z"
+        }
+      ],
+      "started_today": [
+        {
+          "game": "Boston Bruins @ New Jersey Devils",
+          "play": "Boston Bruins moneyline at +154 (1.5 units)",
+          "result": "LOSS"
+        },
+        {
+          "game": "Calgary Flames @ Florida Panthers",
+          "play": "Florida Panthers moneyline at -212 (1 unit)",
+          "result": "in play"
+        }
+      ],
+      "record_last_30_days": {
+        "record": "61-47",
+        "units": 8.01,
+        "roi_percent": 3.3
+      }
+    },
+    {
+      "sport": "NFL",
+      "page": "https://sharpflowhq.com/nfl/",
+      "free_reads": [],
+      "other_games_on_board": [],
+      "started_today": [],
+      "record_last_30_days": {
+        "record": "21-18-2",
+        "units": 1.48,
+        "roi_percent": 1.7
+      }
+    },
+    {
+      "sport": "College basketball",
+      "page": "https://sharpflowhq.com/college-basketball/",
+      "free_reads": [],
+      "other_games_on_board": [
+        {
+          "game": "Queens (NC) Royals @ North Alabama Lions",
+          "proven_for": null,
+          "proven_against": null,
+          "locks_at": "2026-12-19T20:45:00.000Z"
+        },
+        {
+          "game": "Villanova Wildcats @ Creighton Bluejays",
+          "proven_for": 1,
+          "proven_against": 0,
+          "locks_at": "2026-12-20T00:45:00.000Z"
+        },
+        {
+          "game": "Utah State Aggies @ Tulsa Golden Hurricane",
+          "proven_for": 1,
+          "proven_against": 0,
+          "locks_at": "2026-12-20T01:15:00.000Z"
+        },
+        {
+          "game": "Baylor Bears @ Washington Huskies",
+          "proven_for": null,
+          "proven_against": null,
+          "locks_at": "2026-12-20T02:45:00.000Z"
+        }
+      ],
+      "started_today": [
+        {
+          "game": "Mercyhurst Lakers @ St. Bonaventure Bonnies",
+          "play": "Under 133.5 at -101 (3 units)",
+          "result": "WIN"
+        }
+      ],
+      "record_last_30_days": {
+        "record": "71-39-1",
+        "units": 44.46,
+        "roi_percent": 17.6
+      }
+    },
+    {
+      "sport": "College football",
+      "page": "https://sharpflowhq.com/college-football/",
+      "free_reads": [],
+      "other_games_on_board": [
+        {
+          "game": "Boise State @ Texas",
+          "proven_for": 1,
+          "proven_against": 0,
+          "locks_at": "2026-12-19T20:15:00.000Z"
+        },
+        {
+          "game": "Stephen F. Austin @ Montana State",
+          "proven_for": 1,
+          "proven_against": 0,
+          "locks_at": "2026-12-20T00:45:00.000Z"
+        }
+      ],
+      "started_today": [
+        {
+          "game": "Iowa @ Tennessee",
+          "play": "Iowa moneyline at +177 (3 units)",
+          "result": "in play"
+        }
+      ],
+      "record_last_30_days": {
+        "record": "36-23-1",
+        "units": 8.87,
+        "roi_percent": 6.7
+      }
+    },
+    {
+      "sport": "MLB",
+      "page": "https://sharpflowhq.com/mlb/",
+      "free_reads": [],
+      "other_games_on_board": [],
+      "started_today": [],
+      "record_last_30_days": null
+    },
+    {
+      "sport": "WNBA",
+      "page": "https://sharpflowhq.com/wnba/",
+      "free_reads": [],
+      "other_games_on_board": [],
+      "started_today": [],
+      "record_last_30_days": null
+    },
+    {
+      "sport": "Soccer",
+      "page": "https://sharpflowhq.com/soccer/",
+      "free_reads": [],
+      "other_games_on_board": [],
+      "started_today": [
+        {
+          "game": "Newcastle United FC vs Brentford FC",
+          "play": "Brentford FC moneyline at +104 (2.5 units)",
+          "result": "LOSS"
+        },
+        {
+          "game": "Real Racing Club vs Sevilla FC",
+          "play": "Sevilla FC moneyline at -186 (1 unit)",
+          "result": "WIN"
+        }
+      ],
+      "record_last_30_days": {
+        "record": "16-21",
+        "units": -13.27,
+        "roi_percent": -23.3
+      }
+    },
+    {
+      "sport": "Tennis (ATP)",
+      "page": "https://sharpflowhq.com/tennis/",
+      "free_reads": [],
+      "other_games_on_board": [],
+      "started_today": [],
+      "record_last_30_days": {
+        "record": "50-27-3",
+        "units": 21.07,
+        "roi_percent": 15.6
+      }
+    },
+    {
+      "sport": "UFC",
+      "page": "https://sharpflowhq.com/ufc/",
+      "free_reads": [],
+      "other_games_on_board": [],
+      "started_today": [],
+      "record_last_30_days": {
+        "record": "7-2",
+        "units": 5.44,
+        "roi_percent": 41.8
+      }
+    },
+    {
+      "sport": "Counter-Strike 2",
+      "page": "https://sharpflowhq.com/cs2/",
+      "free_reads": [],
+      "other_games_on_board": [],
+      "started_today": [
+        {
+          "game": "STATE vs WBT",
+          "play": "WBT moneyline at +111 (2.5 units)",
+          "result": "WIN"
+        },
+        {
+          "game": "SAW vs BIG Academy",
+          "play": "SAW moneyline at -213 (1 unit)",
+          "result": "WIN"
+        },
+        {
+          "game": "B8 vs WBT",
+          "play": "B8 moneyline at -233 (1 unit)",
+          "result": "in play"
+        }
+      ],
+      "record_last_30_days": {
+        "record": "69-42",
+        "units": 6.49,
+        "roi_percent": 3.2
+      }
+    },
+    {
+      "sport": "League of Legends",
+      "page": "https://sharpflowhq.com/league-of-legends/",
+      "free_reads": [],
+      "other_games_on_board": [],
+      "started_today": [],
+      "record_last_30_days": null
+    }
+  ]
+}

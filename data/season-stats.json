@@ -1,0 +1,23 @@
+{
+  "nhl": {
+    "totalBets": 961,
+    "wins": 452,
+    "losses": 509,
+    "winRate": 47,
+    "totalProfit": -11.99,
+    "roi": -5.5,
+    "averageOdds": 30,
+    "totalUnitsWagered": 219.8
+  },
+  "cbb": {
+    "totalBets": 1730,
+    "wins": 1023,
+    "losses": 707,
+    "winRate": 59.1,
+    "totalProfit": -164.18,
+    "roi": -9.5,
+    "averageOdds": -508,
+    "totalUnitsWagered": 1735
+  },
+  "lastUpdated": "2026-12-19T18:40:54.557Z"
+}

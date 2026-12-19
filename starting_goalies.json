@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-19",
+  "lastUpdated": "2026-12-19T19:26:04.011Z",
+  "oddsLastUpdated": "2026-12-19T19:26:04.011Z",
+  "games": [
+    {
+      "matchup": "UTA @ EDM",
+      "away": {
+        "team": "UTA",
+        "goalie": "Karel Vejmelka",
+        "confirmed": true,
+        "source": "DRatings"
+      },
+      "home": {
+        "team": "EDM",
+        "goalie": "Tristan Jarry",
+        "confirmed": true,
+        "source": "DRatings"
+      }
+    },
+    {
+      "matchup": "TBL @ TOR",
+      "away": {
+        "team": "TBL",
+        "goalie": "Andrei Vasilevskiy",
+        "confirmed": true,
+        "source": "DRatings"
+      },
+      "home": {
+        "team": "TOR",
+        "goalie": "Anthony Stolarz",
+        "confirmed": true,
+        "source": "DRatings"
+      }
+    },
+    {
+      "matchup": "STL @ WSH",
+      "away": {
+        "team": "STL",
+        "goalie": "Joel Hofer",
+        "confirmed": true,
+        "source": "DRatings"
+      },
+      "home": {
+        "team": "WSH",
+        "goalie": "Logan Thompson",
+        "confirmed": true,
+        "source": "DRatings"
+      }
+    },
+    {
+      "matchup": "DAL @ WPG",
+      "away": {
+        "team": "DAL",
+        "goalie": "Jake Oettinger",
+        "confirmed": true,
+        "source": "DRatings"
+      },
+      "home": {
+        "team": "WPG",
+        "goalie": "Stuart Skinner",
+        "confirmed": true,
+        "source": "DRatings"
+      }
+    },
+    {
+      "matchup": "LAK @ CBJ",
+      "away": {
+        "team": "LAK",
+        "goalie": "Anton Forsberg",
+        "confirmed": true,
+        "source": "DRatings"
+      },
+      "home": {
+        "team": "CBJ",
+        "goalie": "Cam Talbot",
+        "confirmed": true,
+        "source": "DRatings"
+      }
+    },
+    {
+      "matchup": "MTL @ MIN",
+      "away": {
+        "team": "MTL",
+        "goalie": "Jacob Fowler",
+        "confirmed": true,
+        "source": "DRatings"
+      },
+      "home": {
+        "team": "MIN",
+        "goalie": "Jesper Wallstedt",
+        "confirmed": true,
+        "source": "DRatings"
+      }
+    },
+    {
+      "matchup": "SJS @ VAN",
+      "away": {
+        "team": "SJS",
+        "goalie": "Yaroslav Askarov",
+        "confirmed": true,
+        "source": "DRatings"
+      },
+      "home": {
+        "team": "VAN",
+        "goalie": "Leevi Merilainen",
+        "confirmed": true,
+        "source": "DRatings"
+      }
+    }
+  ]
+}
